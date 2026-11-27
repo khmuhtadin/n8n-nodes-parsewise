@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Use the brand's original logo for the node and credential icons (light and dark).
+
 ## 0.1.2
 
 - README: expanded credential setup, every resource with its operations, a step-by-step Extract > Get Status polling > List Results example, and input/error notes.
