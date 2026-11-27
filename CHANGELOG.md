@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- README: expanded credential setup, every resource with its operations, a step-by-step Extract > Get Status polling > List Results example, and input/error notes.
+
 ## 0.1.1
 
 - Add a ready-to-import workflow template in examples/.
